@@ -252,7 +252,7 @@ class ADT7410:
     @property
     def high_resolution(self) -> bool:
         """Whether the device is currently configured for high resolution mode."""
-        return self.resolution_mode == HIGH_RESOLUTION
+        return self._resolution_mode == HIGH_RESOLUTION
 
     @high_resolution.setter
     def high_resolution(self, value: bool) -> None:
